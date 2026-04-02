@@ -1,4 +1,4 @@
-public class problem6 import java.util.*;
+ import java.util.*;
 
 class RateLimiter {
     Map<String, Integer> map = new HashMap<>();
@@ -15,5 +15,5 @@ class RateLimiter {
             System.out.println(rl.allow("user1"));
         }
     }
-}{
 }
+
